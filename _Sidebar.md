@@ -1,4 +1,4 @@
 [Home](https://github.com/kapt-labs/bugboard/wiki)
 ----
- * [Diagrams](https://github.com/kapt-labs/bugboard/wiki/Diagrams)
- * [Update Scripts](https://github.com/kapt-labs/bugboard/wiki/Update-scripts)
+ * [:chart_with_upwards_trend: Diagrams (db doc)](https://github.com/kapt-labs/bugboard/wiki/Diagrams)
+ * [:tea: Update Scripts doc](https://github.com/kapt-labs/bugboard/wiki/Update-scripts)
