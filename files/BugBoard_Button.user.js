@@ -4,7 +4,7 @@
 // @version      0.2
 // @description  Add a link on BugHerd menu to BugBoard.
 // @author       Corentin Bettiol <cb@kapt.mobi>
-// @match        https://www.bugherd.com/organizations/*
+// @match        https://www.bugherd.com/*
 // @grant        none
 // ==/UserScript==
 
