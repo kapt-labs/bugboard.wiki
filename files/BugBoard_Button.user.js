@@ -35,6 +35,6 @@
     var head = document.getElementsByTagName('HEAD')[0];
     var link = document.createElement('style');
     link.innerHTML = ".kapt_logo{padding: 5px; border-radius: 15px; box-shadow: 0 0 5px 2px black inset, 0 0 0 1px black inset; background-color: white;}";
-    link.innerHTML += ".bugboard_logo{transition: background-color 0.3s, box-shadow 0.3s; padding: 3px; border-radius: 3px} .bugboard_logo:hover{animation: blblblbl linear 0.4s; background-color: #252e46; box-shadow: 0 0 3px 2px #252e46; transition: background-color 0.3s, box-shadow 0.3s;} @keyframes blblblbl{20%{transform: rotate(-2deg);} 40%{transform: rotate(5deg);} 60%{transform: rotate(-5deg);} 80%{transform: rotate(2deg);} 100%{transform: rotate(0deg);}}";
+    link.innerHTML += ".bugboard_logo:hover{animation: blblblbl linear 0.4s;} @keyframes blblblbl{20%{transform: rotate(-2deg);} 40%{transform: rotate(5deg);} 60%{transform: rotate(-5deg);} 80%{transform: rotate(2deg);} 100%{transform: rotate(0deg);}}";
     head.appendChild(link);
 })();
