@@ -16,3 +16,8 @@ BugBoard Button add a little button to your BugHerd interface, pointing to bugbo
 Here's a screenshot:
 
 ![](https://i.imgur.com/lOtFg3W.png)
+
+### Bonus?
+Okay.
+
+![](files/bugboardbutton.gif)
