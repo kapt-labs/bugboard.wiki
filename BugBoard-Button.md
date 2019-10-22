@@ -1,7 +1,4 @@
-This is BBB.
-----
-
-BugBoard Button add a little button to your classic BugHerd interface.
+BugBoard Button add a little button to your BugHerd interface, pointing to bugboard.kapt.mobi.
 
 ----
 
