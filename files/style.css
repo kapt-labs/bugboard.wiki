@@ -1,0 +1,33 @@
+.kapt_logo{
+	padding: 5px;
+	border-radius: 15px;
+	box-shadow: 0 0 5px 2px black inset, 0 0 0 1px black inset;
+	background-color: white;
+}
+
+.kapt_logo:hover{
+	animation: eclats 0.8s linear infinite;	
+}
+
+@keyframes eclats{
+0%{text-shadow: -2px -2px 0 #55f,
+                2px -2px 0  #fff,
+                2px 2px 0   #55f,
+                -2px 2px 0  #fff}
+25%{text-shadow: -2px 2px 0 #55f,
+                 -2px -2px 0  #fff,
+                 2px -2px 0   #55f,
+                 2px 2px 0  #fff}
+50%{text-shadow: 2px 2px 0 #55f,
+                 -2px 2px 0  #fff,
+                 -2px -2px 0   #55f,
+                 2px -2px 0  #fff}
+75%{text-shadow: 2px -2px 0 #55f,
+                 2px 2px 0  #fff,
+                 -2px 2px 0   #55f,
+                 -2px -2px 0  #fff}
+100%{text-shadow: -2px -2px 0 #55f,
+                  2px -2px 0  #fff,
+                  2px 2px 0   #55f,
+                  -2px 2px 0  #fff}
+}
