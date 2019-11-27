@@ -14,7 +14,7 @@ So those scripts are reaaaally slow if you have a lot of tasks.
 python3.7 manage.py updatebbdb --all
 ```
 
- * Will execute [script #1](#script-1) **without inserting tags** (can take 1s less to execute)
+ * Will execute [script #1](#script-1) **without inserting tags in db**
  * Will execute [script #2](#script-2)
  * Will execute [script #3](#script-3)
 
