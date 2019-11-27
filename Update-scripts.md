@@ -8,7 +8,7 @@ So those scripts are reaaaally slow if you have a lot of tasks.
 
 ----
 
-### All script in one command
+### All scripts in one command
 
 ```bash
 python3.7 manage.py updatebbdb --all
