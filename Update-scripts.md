@@ -38,7 +38,7 @@ python3.7 manage.py updatebbdb -t
 ```
  * Loop over local task list
    * Update dates, assignees, severity, ...
-   * Delete closed tasks
+   * Delete closed tasks (from local db)
    * Get admin urls
 
 ### Script #3
